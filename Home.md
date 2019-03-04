@@ -1,5 +1,5 @@
 1.登录云服务器,点击“登录”
-
+![云主机控制台](https://github.com/MrSUhj/web_note/blob/master/云主机控制台.jpg)
 2.点击“立即登录”
  
 3.用户名注意是：root,密码为创建云主机时的密码，点击“确认”
